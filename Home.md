@@ -13,3 +13,9 @@ matplotlib.pyplot.plot([1,2,3],[1,2,3])
 [<matplotlib.lines.Line2D object at 0x000002262B473358>]
 matplotlib.pyplot.savefig('test.png')
 ```
+
+Turn off nano syntax highlighting
+```bash
+syntax "disabled" ".*"
+color white "^$"
+```
