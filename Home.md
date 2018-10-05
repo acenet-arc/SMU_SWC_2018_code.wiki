@@ -14,7 +14,7 @@ matplotlib.pyplot.plot([1,2,3],[1,2,3])
 matplotlib.pyplot.savefig('test.png')
 ```
 
-Turn off nano syntax highlighting
+Turn off nano syntax highlighting put the following in '~/.nanorc'
 ```bash
 syntax "disabled" ".*"
 color white "^$"
